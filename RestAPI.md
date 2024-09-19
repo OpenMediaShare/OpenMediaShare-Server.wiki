@@ -91,7 +91,7 @@ Makes the provided session the main active session.
 <details>
   <summary>GET /api/auth/main</summary>
 
-Makes the provided session the main active session.
+Gets list of clients
 
 ##### Responses
 
@@ -102,10 +102,10 @@ Makes the provided session the main active session.
 </details>
 
 # Media 
-## Upload Data
+### Upload Data
 <details>
   <summary>POST /api/media/all</summary>
-
+Updates Info
 ##### Parameters
 Because this is ever changing there is no real way for me to give a full list so please take a look at the current type spec
 [index.d.ts](./src/index.d.ts)
@@ -114,6 +114,56 @@ Because this is ever changing there is no real way for me to give a full list so
 
 > | http code     | content-type                      | response                                                            |
 > |---------------|-----------------------------------|---------------------------------------------------------------------|
+> | `200` | | |
 > | `400` | | |
+
+</details>
+
+### Get
+<details>
+  <summaryGET /api/media/all</summary>
+Gets all media info.
+##### Parameters
+Because this is ever changing there is no real way for me to give a full list so please take a look at the current type spec
+#### VideoMetadata
+[index.d.ts](./src/index.d.ts)
+
+##### Responses
+
+> | http code     | content-type                      | response                                                            |
+> |---------------|-----------------------------------|---------------------------------------------------------------------|
+> | `200` | | |
+
+</details>
+
+<details>
+  <summaryGET /api/media/video</summary>
+Returns basic media data
+##### Parameters
+Because this is ever changing there is no real way for me to give a full list so please take a look at the current type spec
+#### VideoMetadata[video]
+[index.d.ts](./src/index.d.ts)
+
+##### Responses
+
+> | http code     | content-type                      | response                                                            |
+> |---------------|-----------------------------------|---------------------------------------------------------------------|
+> | `200` | | |
+
+</details>
+
+<details>
+  <summaryGET /api/media/video</summary>
+Returns time data
+##### Parameters
+Because this is ever changing there is no real way for me to give a full list so please take a look at the current type spec
+#### VideoMetadata[time]
+[index.d.ts](./src/index.d.ts)
+
+##### Responses
+
+> | http code     | content-type                      | response                                                            |
+> |---------------|-----------------------------------|---------------------------------------------------------------------|
+> | `200` | | |
 
 </details>
