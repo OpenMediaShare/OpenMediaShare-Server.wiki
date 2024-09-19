@@ -1,5 +1,73 @@
 # RestAPI Docs
 
+# Auth 
+> [!NOTE]  
+> You only need to handle auth if your uploading data you don't need any session token for getting data.
+## Upload Data
+<details>
+  <summary>POST /api/auth/openSession</summary>
+
+Creates a valid session from a uuid provided.
+
+##### Parameters
+
+> | name              |  type     | data type      | description                         |
+> |-------------------|-----------|----------------|-------------------------------------|
+> | `uuid`            | required  | string         | uuid that will turn into a vaild session ID |
+> | `service`         | required  | string         | service data is from                        |
+> | `name`            | required  | string         | user friendly name                          |
+
+
+##### Responses
+
+> | http code     | content-type                      | response                                                            |
+> |---------------|-----------------------------------|---------------------------------------------------------------------|
+> | `200` | | |
+> | `400` | | |
+
+</details>
+
+<details>
+  <summary>DELETE /api/auth/closeSession</summary>
+
+Ends a open session cleanly.
+
+##### Parameters
+
+> | name              |  type     | data type      | description                         |
+> |-------------------|-----------|----------------|-------------------------------------|
+> | `uuid`            | required  | string         | uuid that denotes session ID |
+
+
+##### Responses
+
+> | http code     | content-type                      | response                                                            |
+> |---------------|-----------------------------------|---------------------------------------------------------------------|
+> | `200` | | |
+
+</details>
+<details>
+  <summary>POST /api/auth/closeSession</summary>
+
+Ends a open session cleanly.
+
+##### Parameters
+
+> | name              |  type     | data type      | description                         |
+> |-------------------|-----------|----------------|-------------------------------------|
+> | `uuid`            | required  | string         | uuid that denotes session ID |
+
+
+##### Responses
+
+> | http code     | content-type                      | response                                                            |
+> |---------------|-----------------------------------|---------------------------------------------------------------------|
+> | `200` | | |
+
+</details>
+
+# Media 
+## Upload Data
 <details>
   <summary>POST /api/media/all</summary>
 
