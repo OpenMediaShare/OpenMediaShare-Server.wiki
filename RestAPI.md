@@ -3,7 +3,7 @@
 # Auth 
 > [!NOTE]  
 > You only need to handle auth if your uploading data you don't need any session token for getting data.
-## Upload Data
+<details>
 <details>
   <summary>POST /api/auth/openSession</summary>
 
@@ -65,7 +65,7 @@ Ends a open session cleanly.
 > | `200` | | |
 
 </details>
-
+</details>
 # Media 
 ## Upload Data
 <details>
