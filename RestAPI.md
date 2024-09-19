@@ -5,7 +5,7 @@
 > You only need to handle auth if your uploading data you don't need any session token for getting data.
 <details>
 <summary>
-# Upload
+<h1>Upload</h1>
 </summary>
 <details>
   <summary>POST /api/auth/openSession</summary>
