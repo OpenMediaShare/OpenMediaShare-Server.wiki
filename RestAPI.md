@@ -24,7 +24,7 @@ Creates a valid session from a uuid provided.
 > | http code     | content-type                      | response                                                            |
 > |---------------|-----------------------------------|---------------------------------------------------------------------|
 > | `200` | | |
-> | `400` | | |
+> | `409` | text/html; charset=utf-8 | Client with that uuid exists! |
 
 </details>
 
