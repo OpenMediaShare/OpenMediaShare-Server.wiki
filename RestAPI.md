@@ -107,6 +107,7 @@ Gets list of clients
 <details>
   <summary>POST /api/media/all</summary>
 Updates Info
+
 ##### Parameters
 Because this is ever changing there is no real way for me to give a full list so please take a look at the current type spec
 [index.d.ts](./src/index.d.ts)
@@ -164,7 +165,7 @@ Because this is ever changing there is no real way for me to give a full list so
 
 # Controls
 <details>
-<summary>GET /api/control/status</summary>
+<summary>GET /api/controls/status</summary>
 Gets the current playing state
 
 ##### Responses
@@ -174,15 +175,20 @@ Gets the current playing state
 </details>
 
 <details>
-  <summary>GET /api/controls/status</summary>
+  <summary>POST /api/controls/status</summary>
 
 Updates Playing State
 
+##### Parameters
+Because this is ever changing there is no real way for me to give a full list so please take a look at the current type spec
+[index.d.ts](./src/index.d.ts)
+
 ##### Responses
+
 > | http code     | content-type                      | response                                                            |
 > |---------------|-----------------------------------|---------------------------------------------------------------------|
-> | `200` | JSON | [VideoMetadata](./src/index.d.ts) |
-Because this is ever changing there is no real way for me to give a full list so please take a look at the current type spec linked above.
+> | `200` | | |
+> | `400` | | |
 
 </details>
 
