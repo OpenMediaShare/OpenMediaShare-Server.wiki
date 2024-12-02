@@ -174,6 +174,19 @@ Gets the current playing state
 </details>
 
 <details>
+  <summary>GET /api/controls/status</summary>
+
+Updates Playing State
+
+##### Responses
+> | http code     | content-type                      | response                                                            |
+> |---------------|-----------------------------------|---------------------------------------------------------------------|
+> | `200` | JSON | [VideoMetadata](./src/index.d.ts) |
+Because this is ever changing there is no real way for me to give a full list so please take a look at the current type spec linked above.
+
+</details>
+
+<details>
 <summary>POST /api/control/play</summary>
 Plays media of the currently active session if supported.
 
