@@ -1,4 +1,4 @@
-# Network Protocols Docs
+# Network Protocol Docs
 
 ## Rest API Docs
 Hosted: https://waterwolf.net/OpenMediaShare/restAPI#
