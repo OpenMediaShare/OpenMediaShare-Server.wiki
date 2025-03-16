@@ -1,9 +1,9 @@
-Home 
-Usage
-FAQ
-Developers
-Developers: Plugins
-Developers: Plugins: Events
-Developers: Protocol 
-Developers: Protocol: Rest
-Developers: Protocol: Web Sockets
+* Home 
+* Usage
+* FAQ
+* Developers
+    * Plugins
+        * Events
+    * Protocol 
+        * Rest
+        * Web Sockets
